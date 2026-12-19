@@ -111,7 +111,9 @@ def generate_keyboard_h(cli):
     valid_config = dd_layouts or keyboard_h
 
     # Build the layouts.h file.
-    keyboard_h_lines = [GPL2_HEADER_C_LIKE, GENERATED_HEADER_C_LIKE, '#pragma once', '', '#include "quantum.h"']
+    # The pragma tells clangd's unused-include check that this header is an umbrella: a keymap
+    # reaches its LAYOUT macros through the aliases in info_config.h, which the check cannot follow.
+    keyboard_h_lines = [GPL2_HEADER_C_LIKE, GENERATED_HEADER_C_LIKE, '#pragma once', '// IWYU pragma: always_keep', '', '#include "quantum.h"']
 
     if dd_layouts:
         keyboard_h_lines.extend(dd_layouts)
