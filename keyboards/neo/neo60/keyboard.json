@@ -1,7 +1,6 @@
 {
     "keyboard_name": "NEO60",
     "manufacturer":"NEO Studio",
-    "url": "",
     "maintainer": "NEO Studio",
     "usb": {
         "vid": "0x4E45",
