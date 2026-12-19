@@ -64,10 +64,11 @@
   },
   "processor": "STM32F303",
   "bootloader": "stm32-dfu",
-  "community_layouts": ["ortho_4x12", "planck_mit"],
+  "community_layouts": ["ortho_4x12", "ortho_4x12_2u_right", "planck_mit"],
   "layout_aliases": {
     "LAYOUT": "LAYOUT_ortho_4x12",
     "LAYOUT_planck_grid": "LAYOUT_ortho_4x12",
+    "LAYOUT_ortho_4x12_2u_right": "LAYOUT_planck_1x2uR",
     "LAYOUT_planck_mit": "LAYOUT_planck_1x2uC"
   },
   "layouts": {
